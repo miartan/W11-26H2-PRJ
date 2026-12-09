@@ -5,7 +5,7 @@
 This repository contains configuration files, scripts, documentation, research and test results for a customized Windows 11 Pro 26H2 installation.
 
 **Target operating system:** Windows 11 Pro 26H2 x64
-**Target build:** 26300.10075
+**Target build:** 26300.10248
 
 The project aims to improve gaming performance, particularly minimum FPS and frame-time consistency, while maintaining system stability, compatibility, usability and reasonable idle power consumption.
 
