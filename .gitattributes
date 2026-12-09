@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Normalize text files to LF in the Git repository
+* text=auto eol=lf
+
+# Windows-specific scripts and batch files can use CRLF if needed
+*.bat text eol=crlf
+*.cmd text eol=crlf
