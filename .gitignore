@@ -1,0 +1,25 @@
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.log
+
+# Generated Windows installation images
+*.iso
+*.wim
+*.esd
+*.vhd
+*.vhdx
+
+# Local credentials and private files
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+autounattend.local.xml
+unattend.local.xml
